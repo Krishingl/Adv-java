@@ -1,0 +1,5 @@
+package com.krush.jdbc_demo;
+
+public class Test03_Stmt_TableCreation {
+
+}

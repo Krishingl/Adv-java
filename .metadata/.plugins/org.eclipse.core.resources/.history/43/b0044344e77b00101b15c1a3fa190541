@@ -1,0 +1,18 @@
+package com.krush.jdbc;
+
+import java.sql.Connection;
+import java.sql.Driver;
+import java.sql.DriverManager;
+public class DBConn3 {
+
+	
+	public static void main(String[] args) {
+		
+		
+		Driver d= new oracle.jdbc.driver.OracleDriver();
+		          DriverManager.registerDriver(d);
+		Connection con =  DriverManager.getConnection(null);
+		
+		
+	}
+}

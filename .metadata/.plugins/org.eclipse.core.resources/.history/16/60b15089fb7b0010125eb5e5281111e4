@@ -1,0 +1,23 @@
+package com.krush.jdbc_demo;
+
+
+import java.sql.DriverManager;
+import java.sql.Driver;
+import java.sql.SQLException;
+public class Test02_smt_SchemaCreation {
+    public static void main(String[] args) {
+	
+    	try {
+    //1.Loading Driver
+    	
+    	
+    Class.forName("oracle.jdbc.driver.OracleDriver");
+    
+    	}
+    	catch(ClassNotFoundException e)
+    	{
+    		e.printStackTrace();
+    	}
+    	
+	}
+}

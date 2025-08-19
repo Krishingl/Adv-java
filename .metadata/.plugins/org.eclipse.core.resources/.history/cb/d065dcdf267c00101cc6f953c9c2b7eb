@@ -1,0 +1,14 @@
+package com.krush.jdbc_demo;
+
+import java.sql.DriverManager;
+import java.sql.Connection;
+import java.sql.Statement;
+import java.sql.SQLException;
+
+public class Test03_Stmt_TableCreation {
+	
+	public static void main(String[] args) {
+		
+	}
+
+}
